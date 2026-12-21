@@ -53,6 +53,7 @@ button,input{font:inherit}:focus-visible{outline:3px solid var(--gold);outline-o
 .tk{display:flex;gap:44px;white-space:nowrap;padding:11px 0 11px 30px;animation:run 70s linear infinite}
 .tk a::before{content:"";display:inline-block;width:7px;height:7px;background:#fff;border-radius:50%;margin-right:12px;vertical-align:1px}
 .tick:hover .tk{animation-play-state:paused}
+.tk,.tk a,.nav a,.chip,.tick b{flex:none}
 @keyframes run{to{transform:translateX(-50%)}}
 </style>
 <div class="tick" role="region" aria-label="Latest headlines"><b>LATEST</b><div class="tk" id="tk"></div></div>
