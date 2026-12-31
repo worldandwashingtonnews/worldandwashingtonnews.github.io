@@ -6,6 +6,8 @@ from datetime import datetime
 from email.utils import format_datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from columns_data import COLUMNS
+from functools import partial
+open = partial(open, encoding='utf-8', newline='\n')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://worldandwashingtonnews.github.io/"
 YT = "https://www.youtube.com/@worldandwashingtonnews"
